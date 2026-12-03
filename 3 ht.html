@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تطبيق أساسيات jQuery</title>
+  <style>
+    body { font-family: Tahoma, Arial, sans-serif; max-width: 780px; margin: 30px auto; background: #f4f6f8; padding: 20px; color: #222; line-height: 1.6; }
+    .section { background: white; padding: 20px; margin-bottom: 20px; border-radius: 10px; border-right: 5px solid #0769ad; box-shadow: 0 2px 8px #0001; }
+    h1, h3 { color: #0769ad; }
+    button { padding: 8px 14px; margin: 4px 2px; border: 0; border-radius: 6px; background: #0769ad; color: white; cursor: pointer; }
+    .secondary { background: #2a9d8f; } .danger { background: #c1121f; }
+    input { padding: 8px 10px; border: 1px solid #ccc; border-radius: 6px; }
+    .box { margin-top: 12px; padding: 15px; background: #e9f2f9; border: 1px dashed #0769ad; border-radius: 8px; text-align: center; font-weight: bold; }
+    .highlight { background: #ffe066 !important; color: #000 !important; border: 2px solid #f59f00 !important; }
+    ul { padding-right: 20px; }
+    li { background: #f1f3f5; margin: 6px 0; padding: 8px 12px; border-radius: 6px; display: flex; justify-content: space-between; align-items: center; }
+  </style>
+</head>
+<body>
+  <h1>تطبيق عملي: أساسيات مكتبة jQuery</h1>
+
+  <div class="section">
+    <h3>1. تغيير النص والتنسيق</h3>
+    <p id="demoText">هذا نص تجريبي يمكن تغييره.</p>
+    <button id="btnChangeText">تغيير النص</button>
+    <button id="btnChangeHtml">إضافة HTML</button>
+    <button id="btnToggleClass" class="secondary">تبديل التنسيق</button>
+    <button id="btnCss" class="danger">تغيير اللون</button>
+  </div>
+
+  <div class="section">
+    <h3>2. التأثيرات والحركة</h3>
+    <button id="btnHide">إخفاء</button>
+    <button id="btnShow">إظهار</button>
+    <button id="btnFade" class="secondary">تلاشي</button>
+    <button id="btnSlide" class="secondary">انزلاق</button>
+    <div id="effectBox" class="box">راقب تأثيرات jQuery على هذا الصندوق</div>
+  </div>
+
+  <div class="section">
+    <h3>3. الأحداث التفاعلية</h3>
+    <input type="text" id="liveInput" placeholder="اكتب اسمك هنا">
+    <p>المعاينة الفورية: <strong id="livePreview">---</strong></p>
+  </div>
+
+  <div class="section">
+    <h3>4. إضافة وحذف عناصر</h3>
+    <input type="text" id="studentItem" placeholder="اسم طالب جديد">
+    <button id="btnAddStudent">إضافة للقائمة</button>
+    <ul id="studentsList">
+      <li><span>أحمد علي</span><button class="danger delete-btn">حذف</button></li>
+      <li><span>سارة محمد</span><button class="danger delete-btn">حذف</button></li>
+    </ul>
+  </div>
+
+  <!-- يجب تحميل jQuery قبل ملف JavaScript الخاص بنا -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="04_jquery_basics.js"></script>
+</body>
+</html>
